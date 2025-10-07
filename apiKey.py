@@ -1,1 +1,1 @@
-google_gemini_api_key = "AIzaSyDqhsMJs8dntoedI2whD0Pog0uN4K5IOF0"
+google_gemini_api_key = "Enter Your API Key"
